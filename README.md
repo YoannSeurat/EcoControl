@@ -2,7 +2,7 @@
 
 Eco Control est une application web de calcul d'empreinte carbone personnelle, développée dans le cadre du module TI616 (Mini-Projet Numérique Durable). Le projet est accessible en ligne à l'adresse suivante :
 
-**https://yoannseurat.github.io/EcoControl/**
+**https://ecocontrol.yoannseurat.com/**
 
 ---
 
